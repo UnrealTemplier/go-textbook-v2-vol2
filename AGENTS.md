@@ -17,7 +17,7 @@
   - `engine/` — вендорная копия `html-textbook-engine` (**вручную не редактировать**; обновляется через `python3 -m engine.sync --from /home/ut/work/html-textbook-engine`).
   - `book.toml`, `book/` — настройки, хуки, стили и инструменты этого тома.
   - `dist/` — локальный сборочный артефакт (в `.gitignore`, вручную не правится).
-  - - **`project/`:** компилируемый пошаговый сквозной проект тома (LedgerPulse — подсистема финансового учёта и аналитическая витрина (PostgreSQL, Redis, ClickHouse)), целевая версия `go 1.24`, проверяется `go test ./...` в CI.
+  - **`project/`:** компилируемый пошаговый сквозной проект тома (LedgerPulse — подсистема финансового учёта и аналитическая витрина (PostgreSQL, Redis, ClickHouse)), целевая версия `go 1.24`, проверяется `go test ./...` в CI.
 * **Общие документы серии (в родительском каталоге `../`):**
   - `../PRINCIPLES.md` — утверждённый контракт принципов серии `go-textbook-v2`.
   - `../MASTER_PLAN.md` — общий план и статус работ по серии.
@@ -49,9 +49,11 @@
 
 ## 3. Команды сборки и проверки
 ```bash
+python3 book/tools/check_style_vol2.py sources
 python3 -m engine.build --all --strict
-python3 -m engine.audit --strict --no-mermaid-runtime
+python3 -m engine.audit --strict --katex-runtime       # локально (нужен Firefox)
+python3 -m engine.audit --strict --no-mermaid-runtime  # базовый аудит (как в CI)
 ```
 ```bash
-(cd project && go test ./...)
+(cd project && go vet ./... && go test -race ./...)
 ```

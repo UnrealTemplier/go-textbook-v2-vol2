@@ -102,7 +102,7 @@ roadmap_steps = [
   { badge = "Том 3", title_html = "Бэкенд, API, Архитектура и Брокеры", text_html = "REST/OpenAPI/gRPC, Testcontainers/CI, System Design, Clean/DDD, RabbitMQ, Kafka, NATS, Temporal, Outbox и Saga." },
   { badge = "Том 4", title_html = "Распределённые системы и Production", text_html = "CAP/PACELC, Raft/Paxos, отказоустойчивость, AppSec, Observability (Prometheus/OTel/slog), Linux, Nginx, Docker и Kubernetes." },
   { badge = "Том 5", title_html = "Под капотом и Производительность", text_html = "Компилятор Go, SSA, GMP, GC, новинки Go 1.25–1.27, глубокая архитектура CPU/Linux/сетей и профилирование pprof/trace." },
-  { badge = "Том 6", title_html = "Алгоритмы и 247 задач LeetCode", text_html = "Полный курс структур данных и алгоритмов на Go плюс 247 разобранных и протестированных задач собеседований." },
+  { badge = "Том 6", title_html = "Алгоритмы и 150 задач LeetCode", text_html = "Полный курс структур данных и алгоритмов на Go (включая AlgoLab) плюс 150 уникальных дедуплицированных и протестированных задач собеседований." },
   { badge = "Том 7", title_html = "Атлас собеседований (Junior → Staff)", text_html = "Компактные тематические карточки по грейдам для быстрого повторения перед техническими интервью." },
 ]
 footer_html = [
